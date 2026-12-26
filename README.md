@@ -30,4 +30,4 @@ The frontend UI is built. Backend integration is in progress as part of my backe
 **Rishab Kumar** — Final-year BCA student, CIMAGE Professional College, Patna
 
 - GitHub: https://github.com/ezrishab
-- LinkedIn: https://www.linkedin.com/in/rishab-kumar-3b19a3458/
+- LinkedIn: https://www.linkedin.com/in/ezrishab/
