@@ -1,4 +1,4 @@
-name: netflix
+name: streamflix
 description: "StreamFlix - Flutter streaming app UI with home feed, content rows, search and detail screens"
 publish_to: 'none'
 version: 3.0.0+1
