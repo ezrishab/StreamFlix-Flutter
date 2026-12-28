@@ -2,17 +2,17 @@
 
 StreamFlix is a Flutter streaming-app interface built to practise modern mobile UI development, reusable widgets, state management and screen navigation. It is a frontend-focused project: the UI is built, and backend integration is in progress as part of my backend learning journey.
 
-## Features
+By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
+## Features
 - Home feed with featured content and horizontally scrollable content rows
 - Movie / show detail screens and person detail screen
 - Search, My List, Downloads, Notifications and Coming Soon screens
 - Video player and trailer player screens
-- Profile selection and auth screens
+- Profile selection and auth screens (login, signup, forgot password)
 - Responsive layout with cached network images and shimmer loading placeholders
 
-## Tech Stack
-
+## Tech stack
 | Area | Tools |
 |---|---|
 | Framework | Flutter, Dart |
@@ -22,23 +22,7 @@ StreamFlix is a Flutter streaming-app interface built to practise modern mobile 
 | UI | `carousel_slider`, `card_swiper`, `flutter_animate`, `shimmer`, `responsive_framework` |
 | Utilities | `intl`, `share_plus`, `url_launcher`, `flutter_local_notifications` |
 
-## Project Structure
-
-```text
-lib/
-├── main.dart        # App entry point
-├── constants/       # Shared constants
-├── data/            # Local / sample data sources
-├── models/          # Data models
-├── navigation/      # Routing and navigation setup
-├── providers/       # Riverpod providers (state management)
-├── screens/         # Home, search, detail, player, profiles, downloads, etc.
-├── services/        # Service layer
-└── widgets/         # Reusable UI widgets
-```
-
-## Getting Started
-
+## How to run
 Prerequisites: Flutter SDK (Dart SDK `^3.12.2`, as specified in `pubspec.yaml`) and an Android/iOS emulator or a physical device.
 
 ```bash
@@ -48,22 +32,32 @@ flutter pub get
 flutter run
 ```
 
-## Project Status
+## Project structure
+```
+lib/
+  main.dart        App entry point
+  constants/       Shared constants (colors, theme, text styles)
+  data/            Local / sample data sources
+  models/          Data models
+  navigation/      Routing and navigation setup
+  providers/       Riverpod providers (state management)
+  screens/         Home, search, detail, player, profiles, downloads, auth
+  services/        Service layer
+  widgets/         Reusable UI widgets
+```
 
-- ✅ Frontend UI: home feed, content rows, detail, search and player screens
-- 🔄 In progress: backend integration and real content data, as part of learning backend development
-- 📌 Next steps: connect a backend API, add user accounts, and polish loading/error states
+## Project status
+- Frontend UI: home feed, content rows, detail, search and player screens — done
+- Backend integration and real content data — in progress, as part of learning backend development
 
-## What I Practised
-
-- Building a multi-screen Flutter app with reusable widgets
-- Managing app state with Riverpod
-- Handling network images, caching and loading placeholders
-- Structuring a Flutter codebase into models, providers, services, screens and widgets
+## Future scope
+- Connect a backend API for real content data
+- User accounts with saved My List sync
+- Polish loading and error states on every screen
 
 ## Author
 
-**Rishab Kumar** — Final-year BCA student, CIMAGE Professional College, Patna (2024–2027). Open to Software Developer / Flutter Developer internships.
+**Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna (2024–2027). Open to internships and entry-level IT roles.
 
 - GitHub: https://github.com/ezrishab
 - LinkedIn: https://www.linkedin.com/in/ezrishab/

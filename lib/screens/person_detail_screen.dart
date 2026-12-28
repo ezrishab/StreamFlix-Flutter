@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import '../constants/app_colors.dart';
 
-
 class PersonDetailScreen extends StatelessWidget {
   final int personId;
   final String? personName;
