@@ -29,7 +29,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
     final state = ref.watch(appStateProvider);
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: SafeArea(
         child: Column(
           children: [
@@ -38,7 +38,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
               child: Container(
                 height: 44,
                 decoration: BoxDecoration(
-                  color: AppColors.netflixDarkGrey,
+                  color: AppColors.streamflixDarkGrey,
                   borderRadius: BorderRadius.circular(4),
                 ),
                 child: TextField(
@@ -92,7 +92,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
           child: Container(
             height: 100,
             decoration: BoxDecoration(
-              color: AppColors.netflixDarkGrey,
+              color: AppColors.streamflixDarkGrey,
               borderRadius: BorderRadius.circular(4),
             ),
             child: Row(
@@ -110,11 +110,11 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                     memCacheWidth: 280,
                     placeholder: (context, url) => Container(
                       width: 140, height: 100,
-                      color: AppColors.netflixMediumGrey,
+                      color: AppColors.streamflixMediumGrey,
                     ),
                     errorWidget: (context, url, error) => Container(
                       width: 140, height: 100,
-                      color: AppColors.netflixMediumGrey,
+                      color: AppColors.streamflixMediumGrey,
                       child: const Icon(Icons.movie, color: Color(0xFF808080)),
                     ),
                   ),
@@ -185,7 +185,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                   gradient: const LinearGradient(
                     begin: Alignment.topLeft,
                     end: Alignment.bottomRight,
-                    colors: [AppColors.netflixDarkGrey, AppColors.netflixMediumGrey],
+                    colors: [AppColors.streamflixDarkGrey, AppColors.streamflixMediumGrey],
                   ),
                 ),
                 child: const Center(

@@ -14,13 +14,13 @@ class PersonDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: CustomScrollView(
         slivers: [
           SliverAppBar(
             expandedHeight: 200,
             pinned: true,
-            backgroundColor: AppColors.netflixBlack,
+            backgroundColor: AppColors.streamflixBlack,
             leading: GestureDetector(
               onTap: () => Navigator.of(context).pop(),
               child: Container(
@@ -34,7 +34,7 @@ class PersonDetailScreen extends StatelessWidget {
             ),
             flexibleSpace: FlexibleSpaceBar(
               background: Container(
-                color: AppColors.netflixDarkGrey,
+                color: AppColors.streamflixDarkGrey,
                 child: const Center(
                   child: Icon(Icons.person, color: Color(0xFF555555), size: 80),
                 ),
@@ -59,7 +59,7 @@ class PersonDetailScreen extends StatelessWidget {
                   Container(
                     padding: const EdgeInsets.all(16),
                     decoration: BoxDecoration(
-                      color: AppColors.netflixDarkGrey,
+                      color: AppColors.streamflixDarkGrey,
                       borderRadius: BorderRadius.circular(8),
                     ),
                     child: const Text(

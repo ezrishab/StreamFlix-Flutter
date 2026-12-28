@@ -33,14 +33,14 @@ class FeaturedBanner extends StatelessWidget {
             fit: BoxFit.cover,
             memCacheWidth: (MediaQuery.of(context).size.width * 2).toInt(),
             placeholder: (context, url) => Container(
-              color: AppColors.netflixMediumGrey,
+              color: AppColors.streamflixMediumGrey,
               child: const Center(
-                child: CircularProgressIndicator(color: AppColors.netflixRed),
+                child: CircularProgressIndicator(color: AppColors.streamflixRed),
               ),
             ),
             errorWidget: (context, url, error) => Container(
-              color: AppColors.netflixMediumGrey,
-              child: const Icon(Icons.movie, color: AppColors.netflixLightGrey, size: 48),
+              color: AppColors.streamflixMediumGrey,
+              child: const Icon(Icons.movie, color: AppColors.streamflixLightGrey, size: 48),
             ),
           ),
           Container(
@@ -48,7 +48,7 @@ class FeaturedBanner extends StatelessWidget {
               gradient: LinearGradient(
                 begin: Alignment.topCenter,
                 end: Alignment.bottomCenter,
-                colors: [AppColors.transparent, AppColors.transparent, AppColors.netflixBlack],
+                colors: [AppColors.transparent, AppColors.transparent, AppColors.streamflixBlack],
                 stops: [0.0, 0.4, 1.0],
               ),
             ),
@@ -65,9 +65,9 @@ class FeaturedBanner extends StatelessWidget {
                     child: Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        const Text('N', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppColors.netflixRed)),
+                        const Text('N', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppColors.streamflixRed)),
                         const SizedBox(width: 4),
-                        Text('SERIES', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: AppColors.netflixWhite, letterSpacing: 2)),
+                        Text('SERIES', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: AppColors.streamflixWhite, letterSpacing: 2)),
                       ],
                     ),
                   ),
@@ -76,7 +76,7 @@ class FeaturedBanner extends StatelessWidget {
                   style: const TextStyle(
                     fontSize: 24,
                     fontWeight: FontWeight.w800,
-                    color: AppColors.netflixWhite,
+                    color: AppColors.streamflixWhite,
                     letterSpacing: 1,
                   ),
                   textAlign: TextAlign.center,
@@ -151,9 +151,9 @@ class FeaturedBanner extends StatelessWidget {
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(icon, color: AppColors.netflixWhite, size: 28),
+          Icon(icon, color: AppColors.streamflixWhite, size: 28),
           const SizedBox(height: 2),
-          Text(label, style: const TextStyle(fontSize: 10, color: AppColors.netflixWhite)),
+          Text(label, style: const TextStyle(fontSize: 10, color: AppColors.streamflixWhite)),
         ],
       ),
     );

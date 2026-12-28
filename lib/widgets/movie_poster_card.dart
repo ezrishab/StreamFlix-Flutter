@@ -41,7 +41,7 @@ class MoviePosterCard extends StatelessWidget {
             height: cardHeight,
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(4),
-              color: AppColors.netflixMediumGrey,
+              color: AppColors.streamflixMediumGrey,
             ),
             child: ClipRRect(
               borderRadius: BorderRadius.circular(4),
@@ -53,15 +53,15 @@ class MoviePosterCard extends StatelessWidget {
                     fit: BoxFit.cover,
                     memCacheWidth: (cardWidth * 2).toInt(),
                     placeholder: (context, url) => Container(
-                      color: AppColors.netflixMediumGrey,
+                      color: AppColors.streamflixMediumGrey,
                       child: const Center(
-                        child: Icon(Icons.movie, color: AppColors.netflixLightGrey, size: 32),
+                        child: Icon(Icons.movie, color: AppColors.streamflixLightGrey, size: 32),
                       ),
                     ),
                     errorWidget: (context, url, error) => Container(
-                      color: AppColors.netflixMediumGrey,
+                      color: AppColors.streamflixMediumGrey,
                       child: const Center(
-                        child: Icon(Icons.movie, color: AppColors.netflixLightGrey, size: 32),
+                        child: Icon(Icons.movie, color: AppColors.streamflixLightGrey, size: 32),
                       ),
                     ),
                   ),
@@ -129,7 +129,7 @@ class MoviePosterCard extends StatelessWidget {
                 style: const TextStyle(
                   fontSize: 11,
                   fontWeight: FontWeight.w500,
-                  color: AppColors.netflixWhite,
+                  color: AppColors.streamflixWhite,
                 ),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,

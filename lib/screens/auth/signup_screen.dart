@@ -30,7 +30,7 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: SafeArea(
         child: SingleChildScrollView(
           padding: const EdgeInsets.symmetric(horizontal: 32),
@@ -60,7 +60,7 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
               const SizedBox(height: 50),
               const Text(
                 'Sign Up',
-                style: TextStyle(fontSize: 30, fontWeight: FontWeight.w700, color: AppColors.netflixWhite),
+                style: TextStyle(fontSize: 30, fontWeight: FontWeight.w700, color: AppColors.streamflixWhite),
               ),
               const SizedBox(height: 28),
               _buildField(_nameController, 'Full Name'),
@@ -69,14 +69,14 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
               const SizedBox(height: 16),
               _buildField(_passwordController, 'Password', obscure: _obscurePassword,
                 suffixIcon: IconButton(
-                  icon: Icon(_obscurePassword ? Icons.visibility_off : Icons.visibility, color: AppColors.netflixLightGrey, size: 20),
+                  icon: Icon(_obscurePassword ? Icons.visibility_off : Icons.visibility, color: AppColors.streamflixLightGrey, size: 20),
                   onPressed: () => setState(() => _obscurePassword = !_obscurePassword),
                 ),
               ),
               const SizedBox(height: 16),
               _buildField(_confirmPasswordController, 'Confirm Password', obscure: _obscureConfirm,
                 suffixIcon: IconButton(
-                  icon: Icon(_obscureConfirm ? Icons.visibility_off : Icons.visibility, color: AppColors.netflixLightGrey, size: 20),
+                  icon: Icon(_obscureConfirm ? Icons.visibility_off : Icons.visibility, color: AppColors.streamflixLightGrey, size: 20),
                   onPressed: () => setState(() => _obscureConfirm = !_obscureConfirm),
                 ),
               ),
@@ -85,7 +85,7 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
                 onPressed: () {
                   if (_passwordController.text != _confirmPasswordController.text) {
                     ScaffoldMessenger.of(context).showSnackBar(
-                      const SnackBar(content: Text('Passwords do not match'), backgroundColor: AppColors.netflixRed),
+                      const SnackBar(content: Text('Passwords do not match'), backgroundColor: AppColors.streamflixRed),
                     );
                     return;
                   }
@@ -97,7 +97,7 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
                   Navigator.of(context).pushReplacementNamed('/home');
                 },
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: AppColors.netflixRed,
+                  backgroundColor: AppColors.streamflixRed,
                   padding: const EdgeInsets.symmetric(vertical: 16),
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(4)),
                 ),
@@ -107,10 +107,10 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  const Text('Already have an account? ', style: TextStyle(fontSize: 13, color: AppColors.netflixLightGrey)),
+                  const Text('Already have an account? ', style: TextStyle(fontSize: 13, color: AppColors.streamflixLightGrey)),
                   GestureDetector(
                     onTap: () => Navigator.of(context).pushReplacementNamed('/login'),
-                    child: const Text('Sign in.', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppColors.netflixWhite)),
+                    child: const Text('Sign in.', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppColors.streamflixWhite)),
                   ),
                 ],
               ),
@@ -135,10 +135,10 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
         controller: controller,
         obscureText: obscure,
         keyboardType: keyboardType,
-        style: const TextStyle(fontSize: 15, color: AppColors.netflixWhite),
+        style: const TextStyle(fontSize: 15, color: AppColors.streamflixWhite),
         decoration: InputDecoration(
           hintText: hint,
-          hintStyle: const TextStyle(fontSize: 14, color: AppColors.netflixLightGrey),
+          hintStyle: const TextStyle(fontSize: 14, color: AppColors.streamflixLightGrey),
           contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
           border: InputBorder.none,
           suffixIcon: suffixIcon,

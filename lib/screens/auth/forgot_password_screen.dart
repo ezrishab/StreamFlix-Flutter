@@ -21,9 +21,9 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       appBar: AppBar(
-        backgroundColor: AppColors.netflixBlack,
+        backgroundColor: AppColors.streamflixBlack,
         iconTheme: const IconThemeData(color: Colors.white),
         elevation: 0,
       ),
@@ -41,11 +41,11 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         const SizedBox(height: 30),
-        const Text('Forgot Password', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w700, color: AppColors.netflixWhite)),
+        const Text('Forgot Password', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w700, color: AppColors.streamflixWhite)),
         const SizedBox(height: 16),
         const Text(
           'Enter your email address and we\'ll send you a link to reset your password.',
-          style: TextStyle(fontSize: 14, color: AppColors.netflixLightGrey, height: 1.5),
+          style: TextStyle(fontSize: 14, color: AppColors.streamflixLightGrey, height: 1.5),
         ),
         const SizedBox(height: 32),
         Container(
@@ -58,10 +58,10 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
           child: TextField(
             controller: _emailController,
             keyboardType: TextInputType.emailAddress,
-            style: const TextStyle(fontSize: 15, color: AppColors.netflixWhite),
+            style: const TextStyle(fontSize: 15, color: AppColors.streamflixWhite),
             decoration: const InputDecoration(
               hintText: 'Email address',
-              hintStyle: TextStyle(fontSize: 14, color: AppColors.netflixLightGrey),
+              hintStyle: TextStyle(fontSize: 14, color: AppColors.streamflixLightGrey),
               contentPadding: EdgeInsets.symmetric(horizontal: 16, vertical: 14),
               border: InputBorder.none,
             ),
@@ -73,7 +73,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
             setState(() => _sent = true);
           },
           style: ElevatedButton.styleFrom(
-            backgroundColor: AppColors.netflixRed,
+            backgroundColor: AppColors.streamflixRed,
             padding: const EdgeInsets.symmetric(vertical: 16),
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(4)),
           ),
@@ -87,20 +87,20 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        const Icon(Icons.mark_email_read, color: AppColors.netflixRed, size: 64),
+        const Icon(Icons.mark_email_read, color: AppColors.streamflixRed, size: 64),
         const SizedBox(height: 24),
-        const Text('Check your email', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700, color: AppColors.netflixWhite)),
+        const Text('Check your email', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700, color: AppColors.streamflixWhite)),
         const SizedBox(height: 16),
         Text(
           'We\'ve sent a password reset link to\n${_emailController.text}',
           textAlign: TextAlign.center,
-          style: const TextStyle(fontSize: 14, color: AppColors.netflixLightGrey, height: 1.5),
+          style: const TextStyle(fontSize: 14, color: AppColors.streamflixLightGrey, height: 1.5),
         ),
         const SizedBox(height: 32),
         ElevatedButton(
           onPressed: () => Navigator.of(context).pop(),
           style: ElevatedButton.styleFrom(
-            backgroundColor: AppColors.netflixRed,
+            backgroundColor: AppColors.streamflixRed,
             padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 40),
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(4)),
           ),
@@ -109,7 +109,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
         const SizedBox(height: 16),
         TextButton(
           onPressed: () => setState(() => _sent = false),
-          child: const Text('Resend email', style: TextStyle(color: AppColors.netflixWhite)),
+          child: const Text('Resend email', style: TextStyle(color: AppColors.streamflixWhite)),
         ),
       ],
     );

@@ -14,7 +14,7 @@ class MyListScreen extends ConsumerWidget {
     final myList = state.myList.map((c) => c.toMovie()).toList();
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: SafeArea(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,

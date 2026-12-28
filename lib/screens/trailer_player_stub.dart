@@ -74,7 +74,7 @@ class _NativeTrailerPlayerState extends State<_NativeTrailerPlayer> {
 
     if (_controller == null) {
       return const Center(
-        child: CircularProgressIndicator(color: AppColors.netflixRed),
+        child: CircularProgressIndicator(color: AppColors.streamflixRed),
       );
     }
 
@@ -84,7 +84,7 @@ class _NativeTrailerPlayerState extends State<_NativeTrailerPlayer> {
         player: yt.YoutubePlayer(
           controller: _controller!,
           showVideoProgressIndicator: true,
-          progressIndicatorColor: AppColors.netflixRed,
+          progressIndicatorColor: AppColors.streamflixRed,
         ),
         builder: (context, player) {
           return Column(
@@ -129,7 +129,7 @@ class _NativeTrailerPlayerState extends State<_NativeTrailerPlayer> {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              const Icon(Icons.play_circle_outline, color: AppColors.netflixRed, size: 72),
+              const Icon(Icons.play_circle_outline, color: AppColors.streamflixRed, size: 72),
               const SizedBox(height: 20),
               Text(
                 widget.title,
@@ -163,7 +163,7 @@ class _NativeTrailerPlayerState extends State<_NativeTrailerPlayer> {
                     child: Container(
                       padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
                       decoration: BoxDecoration(
-                        color: AppColors.netflixRed,
+                        color: AppColors.streamflixRed,
                         borderRadius: BorderRadius.circular(4),
                       ),
                       child: const Row(

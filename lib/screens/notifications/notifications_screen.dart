@@ -13,7 +13,7 @@ class NotificationsScreen extends ConsumerWidget {
     final provider = ref.watch(_notificationsProvider);
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: SafeArea(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,

@@ -28,7 +28,7 @@ class _EnhancedMainNavigationState extends State<EnhancedMainNavigation> {
     final isDesktop = screenWidth > 900;
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: isDesktop ? _buildDesktopLayout() : _buildMobileLayout(),
       bottomNavigationBar: isDesktop ? null : _buildBottomNav(),
     );
@@ -58,7 +58,7 @@ class _EnhancedMainNavigationState extends State<EnhancedMainNavigation> {
   Widget _buildSideNav() {
     return Container(
       width: 72,
-      color: AppColors.netflixBlack,
+      color: AppColors.streamflixBlack,
       child: Column(
         children: [
           const SizedBox(height: 20),
@@ -82,7 +82,7 @@ class _EnhancedMainNavigationState extends State<EnhancedMainNavigation> {
           children: [
             Icon(
               icon,
-              color: isSelected ? Colors.white : AppColors.netflixLightGrey,
+              color: isSelected ? Colors.white : AppColors.streamflixLightGrey,
               size: 24,
             ),
             const SizedBox(height: 4),
@@ -91,7 +91,7 @@ class _EnhancedMainNavigationState extends State<EnhancedMainNavigation> {
               style: TextStyle(
                 fontSize: 10,
                 fontWeight: isSelected ? FontWeight.w600 : FontWeight.w400,
-                color: isSelected ? Colors.white : AppColors.netflixLightGrey,
+                color: isSelected ? Colors.white : AppColors.streamflixLightGrey,
               ),
             ),
           ],
@@ -140,7 +140,7 @@ class _EnhancedMainNavigationState extends State<EnhancedMainNavigation> {
           children: [
             Icon(
               icon,
-              color: isSelected ? Colors.white : AppColors.netflixLightGrey,
+              color: isSelected ? Colors.white : AppColors.streamflixLightGrey,
               size: 24,
             ),
             const SizedBox(height: 3),
@@ -149,7 +149,7 @@ class _EnhancedMainNavigationState extends State<EnhancedMainNavigation> {
               style: TextStyle(
                 fontSize: 10,
                 fontWeight: isSelected ? FontWeight.w600 : FontWeight.w400,
-                color: isSelected ? Colors.white : AppColors.netflixLightGrey,
+                color: isSelected ? Colors.white : AppColors.streamflixLightGrey,
               ),
             ),
           ],

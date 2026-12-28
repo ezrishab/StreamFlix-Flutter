@@ -11,7 +11,7 @@ class ProfilesScreen extends ConsumerWidget {
     final state = ref.watch(appStateProvider);
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: SafeArea(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
@@ -97,7 +97,7 @@ class ProfilesScreen extends ConsumerWidget {
     try {
       return Color(int.parse(hexColor.replaceFirst('#', '0xFF')));
     } catch (e) {
-      return AppColors.netflixRed;
+      return AppColors.streamflixRed;
     }
   }
 }

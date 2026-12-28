@@ -10,7 +10,7 @@ class MoreScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: SafeArea(
         child: SingleChildScrollView(
           child: Column(
@@ -119,7 +119,7 @@ class MoreScreen extends StatelessWidget {
       {'icon': Icons.question_answer_outlined, 'title': 'FAQ', 'subtitle': 'Common questions'},
       {'icon': Icons.privacy_tip_outlined, 'title': 'Privacy', 'subtitle': 'Data policy'},
       {'icon': Icons.description_outlined, 'title': 'Terms of Use', 'subtitle': 'Legal terms'},
-      {'icon': Icons.info_outline, 'title': 'About', 'subtitle': 'Netflix v2.0.0'},
+      {'icon': Icons.info_outline, 'title': 'About', 'subtitle': 'StreamFlix v2.0.0'},
     ];
 
     return Column(

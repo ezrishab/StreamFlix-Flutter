@@ -26,7 +26,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: Stack(
         fit: StackFit.expand,
         children: [
@@ -35,7 +35,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
               gradient: LinearGradient(
                 begin: Alignment.topCenter,
                 end: Alignment.bottomCenter,
-                colors: [Colors.black54, AppColors.netflixBlack],
+                colors: [Colors.black54, AppColors.streamflixBlack],
                 stops: [0.0, 0.4],
               ),
             ),
@@ -72,7 +72,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                     style: TextStyle(
                       fontSize: 30,
                       fontWeight: FontWeight.w700,
-                      color: AppColors.netflixWhite,
+                      color: AppColors.streamflixWhite,
                     ),
                   ),
                   const SizedBox(height: 28),
@@ -89,7 +89,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                     suffixIcon: IconButton(
                       icon: Icon(
                         _obscurePassword ? Icons.visibility_off : Icons.visibility,
-                        color: AppColors.netflixLightGrey,
+                        color: AppColors.streamflixLightGrey,
                         size: 20,
                       ),
                       onPressed: () => setState(() => _obscurePassword = !_obscurePassword),
@@ -104,12 +104,12 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                         child: Checkbox(
                           value: _rememberMe,
                           onChanged: (v) => setState(() => _rememberMe = v ?? false),
-                          activeColor: AppColors.netflixRed,
-                          side: const BorderSide(color: AppColors.netflixLightGrey),
+                          activeColor: AppColors.streamflixRed,
+                          side: const BorderSide(color: AppColors.streamflixLightGrey),
                         ),
                       ),
                       const SizedBox(width: 8),
-                      const Text('Remember me', style: TextStyle(fontSize: 12, color: AppColors.netflixLightGrey)),
+                      const Text('Remember me', style: TextStyle(fontSize: 12, color: AppColors.streamflixLightGrey)),
                     ],
                   ),
                   const SizedBox(height: 28),
@@ -122,7 +122,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                       Navigator.of(context).pushReplacementNamed('/home');
                     },
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: AppColors.netflixRed,
+                      backgroundColor: AppColors.streamflixRed,
                       padding: const EdgeInsets.symmetric(vertical: 16),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(4)),
                     ),
@@ -141,7 +141,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                       onTap: () => Navigator.of(context).pushNamed('/forgot-password'),
                       child: const Text(
                         'Forgot password?',
-                        style: TextStyle(fontSize: 13, color: AppColors.netflixWhite),
+                        style: TextStyle(fontSize: 13, color: AppColors.streamflixWhite),
                       ),
                     ),
                   ),
@@ -150,8 +150,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       const Text(
-                        "New to Netflix? ",
-                        style: TextStyle(fontSize: 13, color: AppColors.netflixLightGrey),
+                        "New to StreamFlix? ",
+                        style: TextStyle(fontSize: 13, color: AppColors.streamflixLightGrey),
                       ),
                       GestureDetector(
                         onTap: () => Navigator.of(context).pushReplacementNamed('/signup'),
@@ -160,7 +160,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                           style: TextStyle(
                             fontSize: 13,
                             fontWeight: FontWeight.w600,
-                            color: AppColors.netflixWhite,
+                            color: AppColors.streamflixWhite,
                           ),
                         ),
                       ),
@@ -200,10 +200,10 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
         controller: controller,
         obscureText: obscure,
         keyboardType: keyboardType,
-        style: const TextStyle(fontSize: 15, color: AppColors.netflixWhite),
+        style: const TextStyle(fontSize: 15, color: AppColors.streamflixWhite),
         decoration: InputDecoration(
           hintText: hint,
-          hintStyle: const TextStyle(fontSize: 14, color: AppColors.netflixLightGrey),
+          hintStyle: const TextStyle(fontSize: 14, color: AppColors.streamflixLightGrey),
           contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
           border: InputBorder.none,
           suffixIcon: suffixIcon,

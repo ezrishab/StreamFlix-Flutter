@@ -15,7 +15,7 @@ class ComingSoonScreen extends ConsumerWidget {
     final state = ref.watch(appStateProvider);
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: SafeArea(
         child: CustomScrollView(
           slivers: [
@@ -24,7 +24,7 @@ class ComingSoonScreen extends ConsumerWidget {
                 padding: EdgeInsets.fromLTRB(16, 16, 16, 8),
                 child: Text(
                   'Coming Soon',
-                  style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: AppColors.netflixWhite),
+                  style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: AppColors.streamflixWhite),
                 ),
               ),
             ),
@@ -39,7 +39,7 @@ class ComingSoonScreen extends ConsumerWidget {
                 padding: EdgeInsets.fromLTRB(16, 24, 16, 8),
                 child: Text(
                   'New & Hot',
-                  style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: AppColors.netflixWhite),
+                  style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: AppColors.streamflixWhite),
                 ),
               ),
             ),
@@ -79,12 +79,12 @@ class ComingSoonScreen extends ConsumerWidget {
                     placeholder: (context, url) => Container(
                       width: double.infinity,
                       height: 200,
-                      color: AppColors.netflixMediumGrey,
+                      color: AppColors.streamflixMediumGrey,
                     ),
                     errorWidget: (context, url, error) => Container(
                       width: double.infinity,
                       height: 200,
-                      color: AppColors.netflixMediumGrey,
+                      color: AppColors.streamflixMediumGrey,
                     ),
                   ),
                   Positioned(
@@ -93,7 +93,7 @@ class ComingSoonScreen extends ConsumerWidget {
                     child: Container(
                       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                       decoration: BoxDecoration(
-                        color: AppColors.netflixRed,
+                        color: AppColors.streamflixRed,
                         borderRadius: BorderRadius.circular(4),
                       ),
                       child: Text(
@@ -120,12 +120,12 @@ class ComingSoonScreen extends ConsumerWidget {
             const SizedBox(height: 8),
             Text(
               item.displayTitle,
-              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.netflixWhite),
+              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.streamflixWhite),
             ),
             const SizedBox(height: 4),
             Text(
               item.overview,
-              style: const TextStyle(fontSize: 12, color: AppColors.netflixLightGrey, height: 1.4),
+              style: const TextStyle(fontSize: 12, color: AppColors.streamflixLightGrey, height: 1.4),
               maxLines: 3,
               overflow: TextOverflow.ellipsis,
             ),

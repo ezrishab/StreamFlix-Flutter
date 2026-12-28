@@ -7,9 +7,9 @@ class TopTenPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       appBar: AppBar(
-        backgroundColor: AppColors.netflixBlack,
+        backgroundColor: AppColors.streamflixBlack,
         title: const Text('Top 10', style: TextStyle(fontWeight: FontWeight.w700)),
         iconTheme: const IconThemeData(color: Colors.white),
       ),
@@ -43,7 +43,7 @@ class TopTenPage extends StatelessWidget {
           Expanded(
             child: Container(
               decoration: BoxDecoration(
-                color: AppColors.netflixDarkGrey,
+                color: AppColors.streamflixDarkGrey,
                 borderRadius: BorderRadius.circular(4),
               ),
             ),

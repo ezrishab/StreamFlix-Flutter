@@ -178,7 +178,7 @@ class _EnhancedPlayerScreenState extends ConsumerState<EnhancedPlayerScreen> {
           alignment: Alignment.center,
           children: [
             if (_isBuffering)
-              const CircularProgressIndicator(color: AppColors.netflixRed, strokeWidth: 2),
+              const CircularProgressIndicator(color: AppColors.streamflixRed, strokeWidth: 2),
             if (!_isPlaying && !_isBuffering)
               Icon(
                 Icons.play_circle_outline,
@@ -360,8 +360,8 @@ class _EnhancedPlayerScreenState extends ConsumerState<EnhancedPlayerScreen> {
       children: [
         SliderTheme(
           data: SliderThemeData(
-            thumbColor: AppColors.netflixRed,
-            activeTrackColor: AppColors.netflixRed,
+            thumbColor: AppColors.streamflixRed,
+            activeTrackColor: AppColors.streamflixRed,
             inactiveTrackColor: Colors.white.withValues(alpha: 0.2),
             thumbShape: const RoundSliderThumbShape(enabledThumbRadius: 6),
             trackHeight: 3,
@@ -550,12 +550,12 @@ class _EnhancedPlayerScreenState extends ConsumerState<EnhancedPlayerScreen> {
                     style: TextStyle(
                       fontSize: 13,
                       fontWeight: isActive ? FontWeight.w700 : FontWeight.w400,
-                      color: isActive ? AppColors.netflixRed : Colors.white,
+                      color: isActive ? AppColors.streamflixRed : Colors.white,
                     ),
                   ),
                   const SizedBox(height: 4),
                   if (isActive)
-                    Container(width: 20, height: 2, color: AppColors.netflixRed),
+                    Container(width: 20, height: 2, color: AppColors.streamflixRed),
                 ],
               ),
             ),
@@ -588,8 +588,8 @@ class _EnhancedPlayerScreenState extends ConsumerState<EnhancedPlayerScreen> {
       children: VideoQualitySetting.values.map((q) {
         final isActive = _videoQuality == q;
         return ListTile(
-          title: Text(q.label, style: TextStyle(color: isActive ? AppColors.netflixRed : Colors.white)),
-          trailing: isActive ? const Icon(Icons.check, color: AppColors.netflixRed) : null,
+          title: Text(q.label, style: TextStyle(color: isActive ? AppColors.streamflixRed : Colors.white)),
+          trailing: isActive ? const Icon(Icons.check, color: AppColors.streamflixRed) : null,
           onTap: () => setState(() {
             _videoQuality = q;
             _showSettingsPanel = false;
@@ -605,8 +605,8 @@ class _EnhancedPlayerScreenState extends ConsumerState<EnhancedPlayerScreen> {
       children: SubtitleLanguage.values.map((s) {
         final isActive = _subtitleLanguage == s;
         return ListTile(
-          title: Text(s.label, style: TextStyle(color: isActive ? AppColors.netflixRed : Colors.white)),
-          trailing: isActive ? const Icon(Icons.check, color: AppColors.netflixRed) : null,
+          title: Text(s.label, style: TextStyle(color: isActive ? AppColors.streamflixRed : Colors.white)),
+          trailing: isActive ? const Icon(Icons.check, color: AppColors.streamflixRed) : null,
           onTap: () => setState(() {
             _subtitleLanguage = s;
             _showSettingsPanel = false;
@@ -622,8 +622,8 @@ class _EnhancedPlayerScreenState extends ConsumerState<EnhancedPlayerScreen> {
       children: AudioLanguage.values.map((a) {
         final isActive = _audioLanguage == a;
         return ListTile(
-          title: Text(a.label, style: TextStyle(color: isActive ? AppColors.netflixRed : Colors.white)),
-          trailing: isActive ? const Icon(Icons.check, color: AppColors.netflixRed) : null,
+          title: Text(a.label, style: TextStyle(color: isActive ? AppColors.streamflixRed : Colors.white)),
+          trailing: isActive ? const Icon(Icons.check, color: AppColors.streamflixRed) : null,
           onTap: () => setState(() {
             _audioLanguage = a;
             _showSettingsPanel = false;
@@ -639,8 +639,8 @@ class _EnhancedPlayerScreenState extends ConsumerState<EnhancedPlayerScreen> {
       children: PlaybackSpeed.values.map((s) {
         final isActive = _playbackSpeed == s;
         return ListTile(
-          title: Text(s.label, style: TextStyle(color: isActive ? AppColors.netflixRed : Colors.white)),
-          trailing: isActive ? const Icon(Icons.check, color: AppColors.netflixRed) : null,
+          title: Text(s.label, style: TextStyle(color: isActive ? AppColors.streamflixRed : Colors.white)),
+          trailing: isActive ? const Icon(Icons.check, color: AppColors.streamflixRed) : null,
           onTap: () => setState(() {
             _playbackSpeed = s;
             _showSettingsPanel = false;
@@ -659,9 +659,9 @@ class _EnhancedPlayerScreenState extends ConsumerState<EnhancedPlayerScreen> {
         return ListTile(
           title: Text(
             m == null ? 'Off' : '$m minutes',
-            style: TextStyle(color: isActive ? AppColors.netflixRed : Colors.white),
+            style: TextStyle(color: isActive ? AppColors.streamflixRed : Colors.white),
           ),
-          trailing: isActive ? const Icon(Icons.check, color: AppColors.netflixRed) : null,
+          trailing: isActive ? const Icon(Icons.check, color: AppColors.streamflixRed) : null,
           onTap: () {
             setState(() {
               _sleepTimerMinutes = m;

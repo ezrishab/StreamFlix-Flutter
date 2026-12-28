@@ -33,7 +33,7 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
     final similar = ref.read(appStateProvider.notifier).getSimilarContent(content);
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: CustomScrollView(
         slivers: [
           _buildSliverAppBar(content),
@@ -49,7 +49,7 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
                   const SizedBox(height: 16),
                   _buildMetaInfo(content),
                   const SizedBox(height: 12),
-                  Text(content.overview, style: const TextStyle(fontSize: 14, color: AppColors.netflixWhite, height: 1.4)),
+                  Text(content.overview, style: const TextStyle(fontSize: 14, color: AppColors.streamflixWhite, height: 1.4)),
                   const SizedBox(height: 16),
                   if (content.voteAverage > 0)
                     Text(
@@ -60,15 +60,15 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
                     const SizedBox(height: 12),
                     Text(
                       content.tagline!,
-                      style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w500, color: AppColors.netflixLightGrey, fontStyle: FontStyle.italic),
+                      style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w500, color: AppColors.streamflixLightGrey, fontStyle: FontStyle.italic),
                     ),
                   ],
                   const SizedBox(height: 20),
                   if (content.director != null)
-                    Text('Creator: ${content.director}', style: const TextStyle(fontSize: 12, color: AppColors.netflixLightGrey)),
+                    Text('Creator: ${content.director}', style: const TextStyle(fontSize: 12, color: AppColors.streamflixLightGrey)),
                   if (content.cast != null) ...[
                     const SizedBox(height: 4),
-                    Text('Cast: ${content.cast}', style: const TextStyle(fontSize: 12, color: AppColors.netflixLightGrey)),
+                    Text('Cast: ${content.cast}', style: const TextStyle(fontSize: 12, color: AppColors.streamflixLightGrey)),
                   ],
                   const SizedBox(height: 24),
                   if (seasons.isNotEmpty) _buildSeasonSelector(seasons),
@@ -77,7 +77,7 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
                   if (episodes.length > 3 && !_showAllEpisodes)
                     TextButton(
                       onPressed: () => setState(() => _showAllEpisodes = true),
-                      child: const Text('Show All Episodes', style: TextStyle(color: AppColors.netflixWhite)),
+                      child: const Text('Show All Episodes', style: TextStyle(color: AppColors.streamflixWhite)),
                     ),
                   const SizedBox(height: 24),
                   if (similar.isNotEmpty) _buildSimilarSection(similar),
@@ -95,7 +95,7 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
     return SliverAppBar(
       expandedHeight: 280,
       pinned: true,
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       leading: GestureDetector(
         onTap: () => Navigator.of(context).pop(),
         child: Container(
@@ -115,15 +115,15 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
               imageUrl: '${ImageConstants.tmdbImageBase}/original${content.backdropPath}',
               fit: BoxFit.cover,
               memCacheWidth: 800,
-              placeholder: (context, url) => Container(color: AppColors.netflixMediumGrey),
-              errorWidget: (context, url, error) => Container(color: AppColors.netflixMediumGrey),
+              placeholder: (context, url) => Container(color: AppColors.streamflixMediumGrey),
+              errorWidget: (context, url, error) => Container(color: AppColors.streamflixMediumGrey),
             ),
             Container(
               decoration: BoxDecoration(
                 gradient: LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
-                  colors: [AppColors.transparent, AppColors.netflixBlack],
+                  colors: [AppColors.transparent, AppColors.streamflixBlack],
                   stops: const [0.4, 1.0],
                 ),
               ),
@@ -186,7 +186,7 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
       child: Container(
         padding: EdgeInsets.symmetric(vertical: 12, horizontal: label != null ? 16 : 12),
         decoration: BoxDecoration(
-          color: AppColors.netflixMediumGrey,
+          color: AppColors.streamflixMediumGrey,
           borderRadius: BorderRadius.circular(4),
         ),
         child: Row(
@@ -213,18 +213,18 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
             '${(content.voteAverage * 10).toInt()}% Match',
             style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: Color(0xFF46D361)),
           ),
-        Text(content.year, style: const TextStyle(fontSize: 13, color: AppColors.netflixLightGrey)),
+        Text(content.year, style: const TextStyle(fontSize: 13, color: AppColors.streamflixLightGrey)),
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
           decoration: BoxDecoration(
-            border: Border.all(color: AppColors.netflixLightGrey),
+            border: Border.all(color: AppColors.streamflixLightGrey),
             borderRadius: BorderRadius.circular(2),
           ),
-          child: Text(content.maturityRating, style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w600, color: AppColors.netflixLightGrey)),
+          child: Text(content.maturityRating, style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w600, color: AppColors.streamflixLightGrey)),
         ),
         if (content.numberOfSeasons != null)
-          Text('${content.numberOfSeasons} Season${content.numberOfSeasons! > 1 ? 's' : ''}', style: const TextStyle(fontSize: 13, color: AppColors.netflixLightGrey)),
-        const Icon(Icons.hd, color: AppColors.netflixLightGrey, size: 16),
+          Text('${content.numberOfSeasons} Season${content.numberOfSeasons! > 1 ? 's' : ''}', style: const TextStyle(fontSize: 13, color: AppColors.streamflixLightGrey)),
+        const Icon(Icons.hd, color: AppColors.streamflixLightGrey, size: 16),
       ],
     );
   }
@@ -233,7 +233,7 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
     return Container(
       height: 40,
       decoration: BoxDecoration(
-        color: AppColors.netflixDarkGrey,
+        color: AppColors.streamflixDarkGrey,
         borderRadius: BorderRadius.circular(4),
       ),
       child: Row(
@@ -249,7 +249,7 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
                 alignment: Alignment.center,
                 decoration: isActive
                     ? BoxDecoration(
-                        border: Border(bottom: BorderSide(color: AppColors.netflixRed, width: 3)),
+                        border: Border(bottom: BorderSide(color: AppColors.streamflixRed, width: 3)),
                       )
                     : null,
                 child: Text(
@@ -257,7 +257,7 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
                   style: TextStyle(
                     fontSize: 12,
                     fontWeight: isActive ? FontWeight.w700 : FontWeight.w500,
-                    color: isActive ? Colors.white : AppColors.netflixLightGrey,
+                    color: isActive ? Colors.white : AppColors.streamflixLightGrey,
                   ),
                 ),
               ),
@@ -289,7 +289,7 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
                   Container(
                     height: 180,
                     width: double.infinity,
-                    color: AppColors.netflixDarkGrey,
+                    color: AppColors.streamflixDarkGrey,
                     child: Center(
                       child: Icon(Icons.play_circle_outline, color: Colors.white.withValues(alpha: 0.5), size: 48),
                     ),
@@ -315,7 +315,7 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
                       color: Colors.white.withValues(alpha: 0.3),
                       child: FractionallySizedBox(
                         widthFactor: episode.progress,
-                        child: Container(color: AppColors.netflixRed),
+                        child: Container(color: AppColors.streamflixRed),
                       ),
                     ),
                   ),
@@ -327,27 +327,27 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
               children: [
                 Text(
                   'E${episode.episodeNumber}',
-                  style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.netflixWhite),
+                  style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.streamflixWhite),
                 ),
                 const SizedBox(width: 8),
                 Expanded(
                   child: Text(
                     episode.title,
-                    style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500, color: AppColors.netflixWhite),
+                    style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500, color: AppColors.streamflixWhite),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                   ),
                 ),
                 GestureDetector(
                   onTap: () {},
-                  child: const Icon(Icons.download, color: AppColors.netflixLightGrey, size: 20),
+                  child: const Icon(Icons.download, color: AppColors.streamflixLightGrey, size: 20),
                 ),
               ],
             ),
             const SizedBox(height: 4),
             Text(
               episode.overview,
-              style: const TextStyle(fontSize: 12, color: AppColors.netflixLightGrey, height: 1.4),
+              style: const TextStyle(fontSize: 12, color: AppColors.streamflixLightGrey, height: 1.4),
               maxLines: 2,
               overflow: TextOverflow.ellipsis,
             ),
@@ -361,7 +361,7 @@ class _SeriesDetailScreenState extends ConsumerState<SeriesDetailScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text('More Like This', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.netflixWhite)),
+        const Text('More Like This', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.streamflixWhite)),
         const SizedBox(height: 12),
         SizedBox(
           height: 200,

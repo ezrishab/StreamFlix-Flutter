@@ -53,15 +53,15 @@ class _EnhancedHomeScreenState extends ConsumerState<EnhancedHomeScreen> {
     final state = ref.watch(appStateProvider);
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: state.isLoading ? _buildLoading() : _buildContent(state),
     );
   }
 
   Widget _buildLoading() {
     return Shimmer.fromColors(
-      baseColor: AppColors.netflixDarkGrey,
-      highlightColor: AppColors.netflixMediumGrey,
+      baseColor: AppColors.streamflixDarkGrey,
+      highlightColor: AppColors.streamflixMediumGrey,
       child: Column(
         children: [
           SizedBox(
@@ -122,7 +122,7 @@ class _EnhancedHomeScreenState extends ConsumerState<EnhancedHomeScreen> {
     return AnimatedContainer(
       duration: const Duration(milliseconds: 300),
       color: _showAppBarBackground
-          ? AppColors.netflixBlack
+          ? AppColors.streamflixBlack
           : Colors.transparent,
       padding: EdgeInsets.only(top: MediaQuery.of(context).padding.top),
       child: SizedBox(
@@ -174,8 +174,8 @@ class _EnhancedHomeScreenState extends ConsumerState<EnhancedHomeScreen> {
               imageUrl: '${ImageConstants.tmdbImageBase}/original${featured.backdropPath}',
               fit: BoxFit.cover,
               memCacheWidth: 1200,
-              placeholder: (context, url) => Container(color: AppColors.netflixMediumGrey),
-              errorWidget: (context, url, error) => Container(color: AppColors.netflixMediumGrey),
+              placeholder: (context, url) => Container(color: AppColors.streamflixMediumGrey),
+              errorWidget: (context, url, error) => Container(color: AppColors.streamflixMediumGrey),
             ),
             Container(
               decoration: BoxDecoration(
@@ -185,7 +185,7 @@ class _EnhancedHomeScreenState extends ConsumerState<EnhancedHomeScreen> {
                   colors: [
                     Colors.transparent,
                     Colors.transparent,
-                    AppColors.netflixBlack,
+                    AppColors.streamflixBlack,
                   ],
                   stops: const [0.0, 0.4, 1.0],
                 ),

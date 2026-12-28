@@ -54,7 +54,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
               child: const Center(
                 child: Icon(
                   Icons.play_circle_outline,
-                  color: AppColors.netflixLightGrey,
+                  color: AppColors.streamflixLightGrey,
                   size: 80,
                 ),
               ),
@@ -113,7 +113,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
                     Text(
                       'Now Playing',
                       style: AppTextStyles.bodySmall.copyWith(
-                        color: AppColors.netflixRed,
+                        color: AppColors.streamflixRed,
                       ),
                     ),
                   ],
@@ -191,8 +191,8 @@ class _PlayerScreenState extends State<PlayerScreen> {
                   Expanded(
                     child: SliderTheme(
                       data: SliderThemeData(
-                        thumbColor: AppColors.netflixRed,
-                        activeTrackColor: AppColors.netflixRed,
+                        thumbColor: AppColors.streamflixRed,
+                        activeTrackColor: AppColors.streamflixRed,
                         inactiveTrackColor: AppColors.pureWhite.withValues(alpha: 0.3),
                         thumbShape: const RoundSliderThumbShape(
                           enabledThumbRadius: 6,

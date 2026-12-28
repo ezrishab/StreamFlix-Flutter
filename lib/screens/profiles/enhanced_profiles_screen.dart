@@ -24,14 +24,14 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
     final state = ref.watch(appStateProvider);
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: SafeArea(
         child: Column(
           children: [
             const SizedBox(height: 40),
             Text(
               _isEditing ? 'Manage Profiles' : "Who's watching?",
-              style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w600, color: AppColors.netflixWhite),
+              style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w600, color: AppColors.streamflixWhite),
             ),
             const SizedBox(height: 40),
             Expanded(
@@ -53,12 +53,12 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
                   margin: const EdgeInsets.only(bottom: 40),
                   padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 10),
                   decoration: BoxDecoration(
-                    border: Border.all(color: AppColors.netflixLightGrey, width: 1.5),
+                    border: Border.all(color: AppColors.streamflixLightGrey, width: 1.5),
                     borderRadius: BorderRadius.circular(4),
                   ),
                   child: const Text(
                     'Manage Profiles',
-                    style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.netflixLightGrey, letterSpacing: 1),
+                    style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.streamflixLightGrey, letterSpacing: 1),
                   ),
                 ),
               ),
@@ -144,7 +144,7 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
           const SizedBox(height: 8),
           Text(
             profile.name,
-            style: const TextStyle(fontSize: 12, color: AppColors.netflixLightGrey),
+            style: const TextStyle(fontSize: 12, color: AppColors.streamflixLightGrey),
             overflow: TextOverflow.ellipsis,
           ),
         ],
@@ -162,16 +162,16 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
             width: 90,
             height: 90,
             decoration: BoxDecoration(
-              color: AppColors.netflixDarkGrey,
+              color: AppColors.streamflixDarkGrey,
               borderRadius: BorderRadius.circular(8),
               border: Border.all(color: const Color(0xFF444444), width: 2),
             ),
             child: const Center(
-              child: Icon(Icons.add, color: AppColors.netflixLightGrey, size: 40),
+              child: Icon(Icons.add, color: AppColors.streamflixLightGrey, size: 40),
             ),
           ),
           const SizedBox(height: 8),
-          const Text('Add Profile', style: TextStyle(fontSize: 12, color: AppColors.netflixLightGrey)),
+          const Text('Add Profile', style: TextStyle(fontSize: 12, color: AppColors.streamflixLightGrey)),
         ],
       ),
     );
@@ -184,7 +184,7 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
 
     showModalBottomSheet(
       context: context,
-      backgroundColor: AppColors.netflixDarkGrey,
+      backgroundColor: AppColors.streamflixDarkGrey,
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(16)),
       ),
@@ -195,7 +195,7 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              const Text('Add Profile', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: AppColors.netflixWhite)),
+              const Text('Add Profile', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: AppColors.streamflixWhite)),
               const SizedBox(height: 20),
               Container(
                 height: 52,
@@ -205,17 +205,17 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
                 ),
                 child: TextField(
                   controller: nameController,
-                  style: const TextStyle(color: AppColors.netflixWhite),
+                  style: const TextStyle(color: AppColors.streamflixWhite),
                   decoration: const InputDecoration(
                     hintText: 'Profile name',
-                    hintStyle: TextStyle(color: AppColors.netflixLightGrey),
+                    hintStyle: TextStyle(color: AppColors.streamflixLightGrey),
                     contentPadding: EdgeInsets.symmetric(horizontal: 16),
                     border: InputBorder.none,
                   ),
                 ),
               ),
               const SizedBox(height: 16),
-              const Text('Avatar Color', style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.netflixWhite)),
+              const Text('Avatar Color', style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.streamflixWhite)),
               const SizedBox(height: 8),
               Wrap(
                 spacing: 10,
@@ -240,12 +240,12 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
               const SizedBox(height: 16),
               Row(
                 children: [
-                  const Text('Kids Profile', style: TextStyle(fontSize: 14, color: AppColors.netflixWhite)),
+                  const Text('Kids Profile', style: TextStyle(fontSize: 14, color: AppColors.streamflixWhite)),
                   const Spacer(),
                   Switch(
                     value: isKids,
                     onChanged: (v) => setModalState(() => isKids = v),
-                    activeThumbColor: AppColors.netflixRed,
+                    activeThumbColor: AppColors.streamflixRed,
                   ),
                 ],
               ),
@@ -264,7 +264,7 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
                   }
                 },
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: AppColors.netflixRed,
+                  backgroundColor: AppColors.streamflixRed,
                   padding: const EdgeInsets.symmetric(vertical: 14),
                 ),
                 child: const Text('Create', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600)),
@@ -283,7 +283,7 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
 
     showModalBottomSheet(
       context: context,
-      backgroundColor: AppColors.netflixDarkGrey,
+      backgroundColor: AppColors.streamflixDarkGrey,
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(16)),
       ),
@@ -297,13 +297,13 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  const Text('Edit Profile', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: AppColors.netflixWhite)),
+                  const Text('Edit Profile', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: AppColors.streamflixWhite)),
                   GestureDetector(
                     onTap: () {
                       ref.read(appStateProvider.notifier).removeProfile(profile.id);
                       Navigator.of(context).pop();
                     },
-                    child: const Icon(Icons.delete, color: AppColors.netflixRed, size: 24),
+                    child: const Icon(Icons.delete, color: AppColors.streamflixRed, size: 24),
                   ),
                 ],
               ),
@@ -316,17 +316,17 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
                 ),
                 child: TextField(
                   controller: nameController,
-                  style: const TextStyle(color: AppColors.netflixWhite),
+                  style: const TextStyle(color: AppColors.streamflixWhite),
                   decoration: const InputDecoration(
                     hintText: 'Profile name',
-                    hintStyle: TextStyle(color: AppColors.netflixLightGrey),
+                    hintStyle: TextStyle(color: AppColors.streamflixLightGrey),
                     contentPadding: EdgeInsets.symmetric(horizontal: 16),
                     border: InputBorder.none,
                   ),
                 ),
               ),
               const SizedBox(height: 16),
-              const Text('Avatar Color', style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.netflixWhite)),
+              const Text('Avatar Color', style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.streamflixWhite)),
               const SizedBox(height: 8),
               Wrap(
                 spacing: 10,
@@ -348,9 +348,9 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
               const SizedBox(height: 16),
               Row(
                 children: [
-                  const Text('Kids Profile', style: TextStyle(fontSize: 14, color: AppColors.netflixWhite)),
+                  const Text('Kids Profile', style: TextStyle(fontSize: 14, color: AppColors.streamflixWhite)),
                   const Spacer(),
-                  Switch(value: isKids, onChanged: (v) => setModalState(() => isKids = v), activeThumbColor: AppColors.netflixRed),
+                  Switch(value: isKids, onChanged: (v) => setModalState(() => isKids = v), activeThumbColor: AppColors.streamflixRed),
                 ],
               ),
               const SizedBox(height: 20),
@@ -364,7 +364,7 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
                   ));
                   Navigator.of(context).pop();
                 },
-                style: ElevatedButton.styleFrom(backgroundColor: AppColors.netflixRed, padding: const EdgeInsets.symmetric(vertical: 14)),
+                style: ElevatedButton.styleFrom(backgroundColor: AppColors.streamflixRed, padding: const EdgeInsets.symmetric(vertical: 14)),
                 child: const Text('Save', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600)),
               ),
             ],
@@ -378,7 +378,7 @@ class _EnhancedProfilesScreenState extends ConsumerState<EnhancedProfilesScreen>
     try {
       return Color(int.parse(hex.replaceFirst('#', '0xFF')));
     } catch (_) {
-      return AppColors.netflixRed;
+      return AppColors.streamflixRed;
     }
   }
 }

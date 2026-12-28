@@ -74,7 +74,7 @@ class TrailerPlayerScreen extends StatelessWidget {
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 10),
                 decoration: BoxDecoration(
-                  color: AppColors.netflixRed,
+                  color: AppColors.streamflixRed,
                   borderRadius: BorderRadius.circular(4),
                 ),
                 child: const Text('Go Back', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600)),

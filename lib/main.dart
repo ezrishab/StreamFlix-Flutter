@@ -19,16 +19,16 @@ void main() {
       systemNavigationBarIconBrightness: Brightness.light,
     ),
   );
-  runApp(const ProviderScope(child: NetflixApp()));
+  runApp(const ProviderScope(child: StreamFlixApp()));
 }
 
-class NetflixApp extends ConsumerWidget {
-  const NetflixApp({super.key});
+class StreamFlixApp extends ConsumerWidget {
+  const StreamFlixApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     return MaterialApp(
-      title: 'Netflix',
+      title: 'StreamFlix',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.darkTheme,
       home: const SplashScreen(),

@@ -14,7 +14,7 @@ class DownloadsScreen extends ConsumerWidget {
     final downloads = state.continueWatching.map((c) => c.toMovie()).toList();
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: SafeArea(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -54,7 +54,7 @@ class DownloadsScreen extends ConsumerWidget {
         children: [
           Icon(Icons.download_done, size: 80, color: Color(0xFF808080)),
           SizedBox(height: 16),
-          Text('Never be without Netflix', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: Color(0xFFF5F5F1))),
+          Text('Never be without StreamFlix', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: Color(0xFFF5F5F1))),
           SizedBox(height: 8),
           Padding(
             padding: EdgeInsets.symmetric(horizontal: 48),
@@ -85,7 +85,7 @@ class DownloadsScreen extends ConsumerWidget {
           child: Container(
             height: 100,
             decoration: BoxDecoration(
-              color: AppColors.netflixDarkGrey,
+              color: AppColors.streamflixDarkGrey,
               borderRadius: BorderRadius.circular(4),
             ),
             child: Row(
@@ -103,7 +103,7 @@ class DownloadsScreen extends ConsumerWidget {
                     errorBuilder: (_, _, _) => Container(
                       width: 140,
                       height: 100,
-                      color: AppColors.netflixMediumGrey,
+                      color: AppColors.streamflixMediumGrey,
                     ),
                   ),
                 ),

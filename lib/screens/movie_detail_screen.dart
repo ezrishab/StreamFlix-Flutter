@@ -70,7 +70,7 @@ class _MovieDetailScreenState extends ConsumerState<MovieDetailScreen> {
   Widget build(BuildContext context) {
     if (_detailProvider.isLoading) {
       return Scaffold(
-        backgroundColor: AppColors.netflixBlack,
+        backgroundColor: AppColors.streamflixBlack,
         body: _buildLoading(),
       );
     }
@@ -78,7 +78,7 @@ class _MovieDetailScreenState extends ConsumerState<MovieDetailScreen> {
     final detail = _detailProvider.movieDetail ?? widget.movie;
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: CustomScrollView(
         slivers: [
           _buildSliverAppBar(detail),
@@ -148,7 +148,7 @@ class _MovieDetailScreenState extends ConsumerState<MovieDetailScreen> {
 
   Widget _buildLoading() {
     return const Center(
-      child: CircularProgressIndicator(color: AppColors.netflixRed),
+      child: CircularProgressIndicator(color: AppColors.streamflixRed),
     );
   }
 
@@ -156,7 +156,7 @@ class _MovieDetailScreenState extends ConsumerState<MovieDetailScreen> {
     return SliverAppBar(
       expandedHeight: 280,
       pinned: true,
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       leading: GestureDetector(
         onTap: () => Navigator.of(context).pop(),
         child: Container(
@@ -189,15 +189,15 @@ class _MovieDetailScreenState extends ConsumerState<MovieDetailScreen> {
               imageUrl: detail.backdropUrl,
               fit: BoxFit.cover,
               memCacheWidth: 800,
-              placeholder: (context, url) => Container(color: AppColors.netflixMediumGrey),
-              errorWidget: (context, url, error) => Container(color: AppColors.netflixMediumGrey),
+              placeholder: (context, url) => Container(color: AppColors.streamflixMediumGrey),
+              errorWidget: (context, url, error) => Container(color: AppColors.streamflixMediumGrey),
             ),
             Container(
               decoration: BoxDecoration(
                 gradient: LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
-                  colors: [AppColors.transparent, AppColors.netflixBlack],
+                  colors: [AppColors.transparent, AppColors.streamflixBlack],
                   stops: const [0.4, 1.0],
                 ),
               ),
@@ -280,14 +280,14 @@ class _MovieDetailScreenState extends ConsumerState<MovieDetailScreen> {
               SnackBar(
                 content: Text(isInList ? 'Removed from My List' : 'Added to My List'),
                 duration: const Duration(seconds: 1),
-                backgroundColor: AppColors.netflixDarkGrey,
+                backgroundColor: AppColors.streamflixDarkGrey,
               ),
             );
           },
           child: Container(
             padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 16),
             decoration: BoxDecoration(
-              color: AppColors.netflixMediumGrey,
+              color: AppColors.streamflixMediumGrey,
               borderRadius: BorderRadius.circular(4),
             ),
             child: Row(
@@ -312,7 +312,7 @@ class _MovieDetailScreenState extends ConsumerState<MovieDetailScreen> {
           child: Container(
             padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 16),
             decoration: BoxDecoration(
-              color: AppColors.netflixMediumGrey,
+              color: AppColors.streamflixMediumGrey,
               borderRadius: BorderRadius.circular(4),
             ),
             child: const Icon(Icons.download, color: Colors.white, size: 24),
@@ -324,7 +324,7 @@ class _MovieDetailScreenState extends ConsumerState<MovieDetailScreen> {
           child: Container(
             padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 12),
             decoration: BoxDecoration(
-              color: AppColors.netflixMediumGrey,
+              color: AppColors.streamflixMediumGrey,
               borderRadius: BorderRadius.circular(4),
             ),
             child: const Icon(Icons.share, color: Colors.white, size: 24),

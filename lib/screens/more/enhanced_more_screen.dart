@@ -11,7 +11,7 @@ class EnhancedMoreScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: SafeArea(
         child: SingleChildScrollView(
           child: Column(
@@ -48,9 +48,9 @@ class EnhancedMoreScreen extends StatelessWidget {
             ),
             SizedBox(width: 12),
             Expanded(
-              child: Text('Rishab', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.netflixWhite)),
+              child: Text('Rishab', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.streamflixWhite)),
             ),
-            Icon(Icons.chevron_right, color: AppColors.netflixLightGrey, size: 28),
+            Icon(Icons.chevron_right, color: AppColors.streamflixLightGrey, size: 28),
           ],
         ),
       ),
@@ -101,13 +101,13 @@ class EnhancedMoreScreen extends StatelessWidget {
             width: 50,
             height: 50,
             decoration: BoxDecoration(
-              color: AppColors.netflixDarkGrey,
+              color: AppColors.streamflixDarkGrey,
               borderRadius: BorderRadius.circular(12),
             ),
             child: Icon(icon, color: Colors.white, size: 22),
           ),
           const SizedBox(height: 6),
-          Text(label, style: const TextStyle(fontSize: 10, color: AppColors.netflixLightGrey)),
+          Text(label, style: const TextStyle(fontSize: 10, color: AppColors.streamflixLightGrey)),
         ],
       ),
     );
@@ -121,7 +121,7 @@ class EnhancedMoreScreen extends StatelessWidget {
       {'icon': Icons.privacy_tip_outlined, 'title': 'Privacy', 'subtitle': 'Data policy'},
       {'icon': Icons.description_outlined, 'title': 'Terms of Use', 'subtitle': 'Legal terms'},
       {'icon': Icons.language, 'title': 'Language', 'subtitle': 'English'},
-      {'icon': Icons.info_outline, 'title': 'About', 'subtitle': 'Netflix v3.0.0'},
+      {'icon': Icons.info_outline, 'title': 'About', 'subtitle': 'StreamFlix v3.0.0'},
     ];
 
     return Column(
@@ -132,18 +132,18 @@ class EnhancedMoreScreen extends StatelessWidget {
         ),
         child: Row(
           children: [
-            Icon(setting['icon'] as IconData, color: AppColors.netflixWhite, size: 22),
+            Icon(setting['icon'] as IconData, color: AppColors.streamflixWhite, size: 22),
             const SizedBox(width: 16),
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(setting['title'] as String, style: const TextStyle(fontSize: 14, color: AppColors.netflixWhite)),
-                  Text(setting['subtitle'] as String, style: const TextStyle(fontSize: 11, color: AppColors.netflixLightGrey)),
+                  Text(setting['title'] as String, style: const TextStyle(fontSize: 14, color: AppColors.streamflixWhite)),
+                  Text(setting['subtitle'] as String, style: const TextStyle(fontSize: 11, color: AppColors.streamflixLightGrey)),
                 ],
               ),
             ),
-            const Icon(Icons.chevron_right, color: AppColors.netflixLightGrey, size: 22),
+            const Icon(Icons.chevron_right, color: AppColors.streamflixLightGrey, size: 22),
           ],
         ),
       )).toList(),

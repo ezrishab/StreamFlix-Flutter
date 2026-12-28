@@ -31,7 +31,7 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
     final state = ref.watch(appStateProvider);
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: SafeArea(
         child: Column(
           children: [
@@ -56,18 +56,18 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
           Container(
             height: 44,
             decoration: BoxDecoration(
-              color: AppColors.netflixDarkGrey,
+              color: AppColors.streamflixDarkGrey,
               borderRadius: BorderRadius.circular(4),
             ),
             child: TextField(
               controller: _searchController,
               focusNode: _focusNode,
               onChanged: (q) => ref.read(appStateProvider.notifier).search(q),
-              style: const TextStyle(fontSize: 14, color: AppColors.netflixWhite),
+              style: const TextStyle(fontSize: 14, color: AppColors.streamflixWhite),
               decoration: InputDecoration(
                 hintText: 'Search titles, genres, cast',
-                hintStyle: const TextStyle(fontSize: 13, color: AppColors.netflixLightGrey),
-                prefixIcon: const Icon(Icons.search, color: AppColors.netflixLightGrey, size: 22),
+                hintStyle: const TextStyle(fontSize: 13, color: AppColors.streamflixLightGrey),
+                prefixIcon: const Icon(Icons.search, color: AppColors.streamflixLightGrey, size: 22),
                 suffixIcon: _searchController.text.isNotEmpty
                     ? GestureDetector(
                         onTap: () {
@@ -75,7 +75,7 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
                           ref.read(appStateProvider.notifier).clearSearch();
                           _focusNode.unfocus();
                         },
-                        child: const Icon(Icons.close, color: AppColors.netflixLightGrey, size: 22),
+                        child: const Icon(Icons.close, color: AppColors.streamflixLightGrey, size: 22),
                       )
                     : null,
                 border: InputBorder.none,
@@ -94,10 +94,10 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
                     child: ChoiceChip(
                       label: Text(f),
                       selected: isActive,
-                      selectedColor: AppColors.netflixRed,
-                      backgroundColor: AppColors.netflixDarkGrey,
+                      selectedColor: AppColors.streamflixRed,
+                      backgroundColor: AppColors.streamflixDarkGrey,
                       labelStyle: TextStyle(
-                        color: isActive ? Colors.white : AppColors.netflixLightGrey,
+                        color: isActive ? Colors.white : AppColors.streamflixLightGrey,
                         fontSize: 12,
                       ),
                       onSelected: (_) {
@@ -129,31 +129,31 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  const Text('Recent Searches', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.netflixWhite)),
+                  const Text('Recent Searches', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.streamflixWhite)),
                   GestureDetector(
                     onTap: () => ref.read(appStateProvider.notifier).clearSearchHistory(),
-                    child: const Text('Clear All', style: TextStyle(fontSize: 13, color: AppColors.netflixRed)),
+                    child: const Text('Clear All', style: TextStyle(fontSize: 13, color: AppColors.streamflixRed)),
                   ),
                 ],
               ),
             ),
             ...state.searchHistory.take(5).map((q) => ListTile(
-              leading: const Icon(Icons.history, color: AppColors.netflixLightGrey, size: 20),
-              title: Text(q, style: const TextStyle(fontSize: 14, color: AppColors.netflixWhite)),
+              leading: const Icon(Icons.history, color: AppColors.streamflixLightGrey, size: 20),
+              title: Text(q, style: const TextStyle(fontSize: 14, color: AppColors.streamflixWhite)),
               trailing: GestureDetector(
                 onTap: () => ref.read(appStateProvider.notifier).removeSearchHistory(q),
-                child: const Icon(Icons.close, color: AppColors.netflixLightGrey, size: 18),
+                child: const Icon(Icons.close, color: AppColors.streamflixLightGrey, size: 18),
               ),
               onTap: () {
                 _searchController.text = q;
                 ref.read(appStateProvider.notifier).search(q);
               },
             )),
-            const Divider(color: AppColors.netflixDarkGrey),
+            const Divider(color: AppColors.streamflixDarkGrey),
           ],
           const Padding(
             padding: EdgeInsets.fromLTRB(16, 12, 16, 12),
-            child: Text('Browse by Genre', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.netflixWhite)),
+            child: Text('Browse by Genre', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.streamflixWhite)),
           ),
           _buildGenreGrid(),
         ],
@@ -211,7 +211,7 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
                 const SizedBox(width: 8),
                 Text(
                   name,
-                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.netflixWhite),
+                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.streamflixWhite),
                 ),
               ],
             ),
@@ -227,13 +227,13 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(Icons.search_off, color: AppColors.netflixLightGrey.withValues(alpha: 0.5), size: 64),
+            Icon(Icons.search_off, color: AppColors.streamflixLightGrey.withValues(alpha: 0.5), size: 64),
             const SizedBox(height: 16),
-            const Text('No results found', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: AppColors.netflixWhite)),
+            const Text('No results found', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: AppColors.streamflixWhite)),
             const SizedBox(height: 8),
             Text(
               'Try searching for something else',
-              style: TextStyle(fontSize: 14, color: AppColors.netflixLightGrey.withValues(alpha: 0.7)),
+              style: TextStyle(fontSize: 14, color: AppColors.streamflixLightGrey.withValues(alpha: 0.7)),
             ),
           ],
         ),
@@ -258,7 +258,7 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
       child: Container(
         height: 100,
         decoration: BoxDecoration(
-          color: AppColors.netflixDarkGrey,
+          color: AppColors.streamflixDarkGrey,
           borderRadius: BorderRadius.circular(8),
         ),
         child: Row(
@@ -274,10 +274,10 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
                 height: 100,
                 fit: BoxFit.cover,
                 memCacheWidth: 280,
-                placeholder: (context, url) => Container(width: 140, height: 100, color: AppColors.netflixMediumGrey),
+                placeholder: (context, url) => Container(width: 140, height: 100, color: AppColors.streamflixMediumGrey),
                 errorWidget: (context, url, error) => Container(
-                  width: 140, height: 100, color: AppColors.netflixMediumGrey,
-                  child: const Icon(Icons.movie, color: AppColors.netflixLightGrey),
+                  width: 140, height: 100, color: AppColors.streamflixMediumGrey,
+                  child: const Icon(Icons.movie, color: AppColors.streamflixLightGrey),
                 ),
               ),
             ),
@@ -290,29 +290,29 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
                   children: [
                     Text(
                       item.displayTitle,
-                      style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.netflixWhite),
+                      style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.streamflixWhite),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                     ),
                     const SizedBox(height: 4),
                     Row(
                       children: [
-                        Icon(item.isTvShow ? Icons.tv : Icons.movie, size: 14, color: AppColors.netflixLightGrey),
+                        Icon(item.isTvShow ? Icons.tv : Icons.movie, size: 14, color: AppColors.streamflixLightGrey),
                         const SizedBox(width: 4),
                         Text(
                           item.isTvShow ? 'TV Series' : item.year,
-                          style: const TextStyle(fontSize: 11, color: AppColors.netflixLightGrey),
+                          style: const TextStyle(fontSize: 11, color: AppColors.streamflixLightGrey),
                         ),
                         const SizedBox(width: 8),
                         Container(
                           padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 1),
                           decoration: BoxDecoration(
-                            border: Border.all(color: AppColors.netflixLightGrey),
+                            border: Border.all(color: AppColors.streamflixLightGrey),
                             borderRadius: BorderRadius.circular(2),
                           ),
                           child: Text(
                             item.maturityRating,
-                            style: const TextStyle(fontSize: 9, fontWeight: FontWeight.w600, color: AppColors.netflixLightGrey),
+                            style: const TextStyle(fontSize: 9, fontWeight: FontWeight.w600, color: AppColors.streamflixLightGrey),
                           ),
                         ),
                       ],
@@ -320,7 +320,7 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
                     const SizedBox(height: 6),
                     Text(
                       item.overview,
-                      style: const TextStyle(fontSize: 11, color: AppColors.netflixLightGrey),
+                      style: const TextStyle(fontSize: 11, color: AppColors.streamflixLightGrey),
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                     ),
@@ -330,7 +330,7 @@ class _EnhancedSearchScreenState extends ConsumerState<EnhancedSearchScreen> {
             ),
             const Padding(
               padding: EdgeInsets.only(right: 8),
-              child: Icon(Icons.chevron_right, color: AppColors.netflixLightGrey),
+              child: Icon(Icons.chevron_right, color: AppColors.streamflixLightGrey),
             ),
           ],
         ),

@@ -4,7 +4,7 @@ import '../constants/app_colors.dart';
 import '../models/movie.dart';
 import '../models/category.dart';
 import '../providers/home_provider.dart';
-import '../widgets/netflix_app_bar.dart';
+import '../widgets/streamflix_app_bar.dart';
 import '../widgets/featured_banner.dart';
 import '../widgets/content_category_row.dart';
 import 'movie_detail_screen.dart';
@@ -53,20 +53,20 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
 
     if (provider.isLoading && provider.trendingAll.isEmpty) {
       return Scaffold(
-        backgroundColor: AppColors.netflixBlack,
+        backgroundColor: AppColors.streamflixBlack,
         body: _buildLoading(),
       );
     }
 
     if (provider.error != null && provider.trendingAll.isEmpty) {
       return Scaffold(
-        backgroundColor: AppColors.netflixBlack,
+        backgroundColor: AppColors.streamflixBlack,
         body: _buildError(provider),
       );
     }
 
     return Scaffold(
-      backgroundColor: AppColors.netflixBlack,
+      backgroundColor: AppColors.streamflixBlack,
       body: Stack(
         children: [
           CustomScrollView(
@@ -93,10 +93,10 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
             top: 0,
             left: 0,
             right: 0,
-            child: NetflixAppBar(
+            child: StreamFlixAppBar(
               showBackButton: false,
               backgroundColor: _showAppBarBackground
-                  ? AppColors.netflixBlack
+                  ? AppColors.streamflixBlack
                   : AppColors.transparent,
               action: GestureDetector(
                 onTap: () => _navigateToProfiles(),
@@ -124,7 +124,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
 
   Widget _buildLoading() {
     return const Center(
-      child: CircularProgressIndicator(color: AppColors.netflixRed),
+      child: CircularProgressIndicator(color: AppColors.streamflixRed),
     );
   }
 
@@ -133,13 +133,13 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          const Icon(Icons.error_outline, color: AppColors.netflixRed, size: 48),
+          const Icon(Icons.error_outline, color: AppColors.streamflixRed, size: 48),
           const SizedBox(height: 16),
-          Text(provider.error ?? 'Something went wrong', style: const TextStyle(color: AppColors.netflixWhite)),
+          Text(provider.error ?? 'Something went wrong', style: const TextStyle(color: AppColors.streamflixWhite)),
           const SizedBox(height: 16),
           ElevatedButton(
             onPressed: () => ref.read(_homeProvider.notifier).loadAllData(),
-            style: ElevatedButton.styleFrom(backgroundColor: AppColors.netflixRed),
+            style: ElevatedButton.styleFrom(backgroundColor: AppColors.streamflixRed),
             child: const Text('Retry', style: TextStyle(color: Colors.white)),
           ),
         ],
