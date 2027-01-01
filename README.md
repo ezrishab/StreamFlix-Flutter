@@ -2,7 +2,7 @@
 
 StreamFlix is a Flutter streaming-app interface built to practise modern mobile UI development, reusable widgets, state management and screen navigation. It is a frontend-focused project: the UI is built, and backend integration is in progress as part of my backend learning journey.
 
-By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
+By **Rishab Kumar (ezrishab)** — Final-Year BCA student, CIMAGE Professional College, Patna (2024–2027). Skills in progress: Flutter, Dart, Java, React and Python.
 
 ## Features
 - Home feed with featured content and horizontally scrollable content rows
@@ -21,6 +21,13 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 | Media | `video_player`, `youtube_player_flutter`, `cached_network_image` |
 | UI | `carousel_slider`, `card_swiper`, `flutter_animate`, `shimmer`, `responsive_framework` |
 | Utilities | `intl`, `share_plus`, `url_launcher`, `flutter_local_notifications` |
+
+## What I learned building this
+- Structuring a Flutter app into screens, widgets, providers, models and services so features stay easy to find and change
+- Managing shared UI state with Riverpod providers instead of passing data through every widget
+- Building responsive layouts that adapt across phone sizes, with cached images and shimmer placeholders while content loads
+- Wiring navigation between feed, detail, search, profile and player screens
+- Integrating video and trailer playback screens, and handling loading and empty states honestly
 
 ## How to run
 Prerequisites: Flutter SDK (Dart SDK `^3.12.2`, as specified in `pubspec.yaml`) and an Android/iOS emulator or a physical device.
@@ -57,7 +64,10 @@ lib/
 
 ## Author
 
-**Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna (2024–2027). Open to internships and entry-level IT roles.
+**Rishab Kumar (ezrishab)** — Final-Year BCA student, CIMAGE Professional College, Patna (2024–2027). Open to internships and entry-level IT roles. Flutter, Java, React and Python learner from Patna, Bihar.
 
 - GitHub: https://github.com/ezrishab
 - LinkedIn: https://www.linkedin.com/in/ezrishab/
+- Instagram: https://www.instagram.com/ezrishab/
+- Portfolio: https://ezrishab.github.io/
+- Google Developer: https://g.dev/ezrishab
