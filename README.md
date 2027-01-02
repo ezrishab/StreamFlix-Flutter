@@ -12,6 +12,37 @@ By **Rishab Kumar (ezrishab)** — Final-Year BCA student, CIMAGE Professional C
 - Profile selection and auth screens (login, signup, forgot password)
 - Responsive layout with cached network images and shimmer loading placeholders
 
+## Screens and feature detail
+
+| Screen | What it does |
+|---|---|
+| Home feed | Featured banner with horizontally scrollable content rows (trending, top picks and categories) |
+| Movie / show detail | Poster, overview, cast entry points and actions such as play, My List and share |
+| Person detail | Actor / creator profile with related titles |
+| Search | Search entry screen for finding movies and shows by title |
+| My List | Saved titles screen for content the user wants to watch later |
+| Downloads | Downloads screen layout for offline-watch content |
+| Notifications | Updates and alerts screen |
+| Coming Soon | Upcoming releases screen with reminder-style layout |
+| Video / trailer player | Playback screens built with `video_player` and `youtube_player_flutter` |
+| Profiles | Profile selection screen before entering the home feed |
+| Auth | Login, signup and forgot-password screens (UI only; backend accounts are in progress) |
+
+### UI details worth noticing
+- Dark streaming theme with reusable content-row and poster-card widgets
+- Cached network images so posters do not reload on every scroll
+- Shimmer placeholders while content rows are loading
+- Carousel / swiper banners with smooth Flutter animations
+- Responsive layout that adapts across phone sizes
+
+## Screenshots
+
+Screenshots will be added here from a real device run (`flutter run`) so they show the actual app, not mockups. Until then, run the app locally using the steps below to see every screen.
+
+| Home feed | Detail screen | Search |
+|---|---|---|
+| Coming soon | Coming soon | Coming soon |
+
 ## Tech stack
 | Area | Tools |
 |---|---|
